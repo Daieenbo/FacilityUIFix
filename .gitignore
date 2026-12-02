@@ -1,0 +1,10 @@
+# 构建产物
+src/bin/
+src/obj/
+
+# IDE / 用户本地文件
+.vs/
+*.user
+
+# 创意工坊描述（只用于发布，不纳入仓库）
+steam_workshop_description.txt
