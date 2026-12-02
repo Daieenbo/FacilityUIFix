@@ -13,7 +13,13 @@ namespace FacilityUIFix
             var go = new GameObject("FacilityUIFix");
             Object.DontDestroyOnLoad(go);
             go.AddComponent<Fixer>();
-            if (Config.Current.verbose) Debug.Log("[FacilityUIFix] loaded, waiting for facility views.");
+
+            // 固定输出一条加载成功信息（不受 verbose 影响），方便用户确认模组是否生效。
+            Config cfg = Config.Current;
+            string version = string.IsNullOrEmpty(info.version) ? "?" : info.version;
+            Debug.Log(string.Format(
+                "[FacilityUIFix] v{0} 加载成功：比特币矿机 / 陈列柜 / 枪械展示架 / 假人 界面修复已就绪（留白 top={1} gap={2} bottom={3}，verbose={4}）",
+                version, cfg.topInset, cfg.gap, cfg.bottomInset, cfg.verbose));
         }
     }
 }
