@@ -42,6 +42,8 @@
 
 ### 方式二：创意工坊
 
+[设施界面修复 — Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3849463462)
+
 订阅后由 Steam 自动下载，游戏启动时自动加载，无需手动放置文件。
 
 ## 配置
