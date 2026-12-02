@@ -1,5 +1,6 @@
 {
-  "topInset": 16.0,
-  "gap": 18.0,
-  "bottomInset": 16.0
+    "topInset": 16.0,
+    "gap": 18.0,
+    "bottomInset": 16.0,
+    "verbose": false
 }
